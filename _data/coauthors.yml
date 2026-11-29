@@ -1,34 +1,95 @@
-"Adams":
-  - firstname: ["Edwin", "E.", "E. P.", "Edwin Plimpton"]
-    url: https://en.wikipedia.org/wiki/Edwin_Plimpton_Adams
+"Adolf":
+  - firstname: ["Dominik"]
+    url: https://universalweasel.wordpress.com/
 
-"Podolsky":
-  - firstname: ["Boris", "B.", "B. Y.", "Boris Yakovlevich"]
-    url: https://en.wikipedia.org/wiki/Boris_Podolsky
+"Aksornthong":
+  - firstname: ["Navin"]
+    url: https://wuriswebssr.walaiautolib.com/researchersInfo/00015203
 
-"Rosen":
-  - firstname: ["Nathan", "N."]
-    url: https://en.wikipedia.org/wiki/Nathan_Rosen
+"Apter":
+  - firstname: ["Arthur W."]
+    url: https://baruch.cuny.edu/profiles/faculty/Arthur-Apter
 
-"Bach": 
-  - firstname: ["Johann Sebastian", "J. S."]
-    url: https://en.wikipedia.org/wiki/Johann_Sebastian_Bach
+"Atmai":
+  - firstname: ["Rachid"]
+    url: https://sites.cos.unt.edu/~atmai/
 
-  - firstname: ["Carl Philipp Emanuel", "C. P. E."]
-    url: https://en.wikipedia.org/wiki/Carl_Philipp_Emanuel_Bach
+"Blue":
+  - firstname: ["Douglas"]
+    url: https://doug.blue/
 
-"Przibram":
-  - firstname: ["Karl"]
-    url: https://link.springer.com/article/10.1007/s00016-019-00242-z
+"Caicedo":
+  - firstname: ["Andrés Eduardo"]
+    url: https://websites.umich.edu/~caicedo/
 
-"Schrödinger":
-  - firstname: ["Erwin"]
-    url: https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger
+"Gappo":
+  - firstname: ["Takehiko"]
+    url: https://sites.google.com/view/takehikogappo/
 
-"Lorentz":
-  - firstname: ["Hendrik Antoon"]
-    url: https://en.wikipedia.org/wiki/Hendrik_Lorentz
+"Gitik":
+  - firstname: ["Moti"]
+    url: https://www.math.tau.ac.il/~gitik/
 
-"Planck":
-  - firstname: ["Max"]
-    url: https://en.wikipedia.org/wiki/Max_Planck
+"Goldberg":
+  - firstname: ["Gabriel"]
+    url: https://math.berkeley.edu/~goldberg/
+
+"Holland":
+  - firstname: ["James"]
+    url: https://sites.math.rutgers.edu/~jch258/index.html
+
+"Jackson":
+  - firstname: ["Stephan"]
+    url: https://sites.cos.unt.edu/~sjackson/
+
+"Kasum":
+  - firstname: ["Obrad"]
+    url: https://obradkasum.github.io/
+
+"Larson":
+  - firstname: ["Paul", "Paul B."]
+    url: https://paulblarson.github.io/
+
+"Levinson":
+  - firstname: ["Derek"]
+    url: https://sites.google.com/view/dereklevinson/home/
+
+"Mohammadpour":
+  - firstname: ["Rahman"]
+    url: https://si-morgh.github.io/math/
+
+"Müller":
+  - firstname: ["Sandra"]
+    url: https://dmg.tuwien.ac.at/sandramueller/
+
+"Neeman":
+  - firstname: ["Itay"]
+    url: https://www.math.ucla.edu/~ineeman/
+
+"Schindler":
+  - firstname: ["Ralf"]
+    url: https://www.uni-muenster.de/FB10/Service/show_perspage.shtml?id=205
+
+"Schlutzenberg":
+  - firstname: ["Farmer"]
+    url: https://sites.google.com/site/schlutzenberg/home-1
+
+"Siskind":
+  - firstname: ["Benjamin"]
+    url: https://sites.google.com/view/siskind/home
+
+"Steel":
+  - firstname: ["John"]
+    url: https://math.berkeley.edu/~steel/
+
+"Trang":
+  - firstname: ["Nam"]
+    url: https://sites.math.unt.edu/~ntrang/
+
+"Wilson":
+  - firstname: ["Trevor", "Trevor M."]
+    url: https://webapps.math.uci.edu/~twilson/
+
+"Zeman":
+  - firstname: ["Martin"]
+    url: https://webapps.math.uci.edu/~mzeman/
